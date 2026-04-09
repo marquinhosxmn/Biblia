@@ -164,9 +164,9 @@ export default function App() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
   
-  // URLs de Checkout Atualizadas (v5)
-  const CHECKOUT_URL_BASIC = "https://go.pepperpay.com.br/2auik";
-  const CHECKOUT_URL_BONUS = "https://go.pepperpay.com.br/pt12q";
+  // URLs de Checkout Atualizadas (v2)
+  const CHECKOUT_URL_BASIC = "https://ggcheckout.app/checkout/v2/dEozdER0grn1w75VG2Yw";
+  const CHECKOUT_URL_BONUS = "https://ggcheckout.app/checkout/v2/BqbVU7AdKxNCI7l5iylL";
 
   useEffect(() => {
     const handleScroll = () => {
